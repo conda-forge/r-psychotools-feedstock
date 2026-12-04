@@ -1,15 +1,15 @@
-{% set version = "0.7-7" %}
+{% set version = "0.7-9" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
   name: r-psychotools
-  version: "{{ version|replace("-", "_") }}"
+  version: {{ version|replace("-", "_") }}
 
 source:
   url:
     - {{ cran_mirror }}/src/contrib/psychotools_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/psychotools/psychotools_{{ version }}.tar.gz
-  sha256: ab6515500f75122f55d0243ede9083c1176e9ae3424f91e9efac5a9813fb359c
+  sha256: e562b178ee170d51ea456eee7929e43e982de2e2d159c8339c77551b255b6362
 
 build:
   number: 0
